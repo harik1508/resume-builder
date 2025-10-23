@@ -1,0 +1,13 @@
+{
+  "Python": ["python", "Python 3", "py"],
+  "JavaScript": ["javascript", "js", "es6", "ecmascript"],
+  "React": ["react", "react.js", "reactjs"],
+  "Node.js": ["node.js", "nodejs", "node"],
+  "FastAPI": ["fastapi", "Fast API"],
+  "SQL": ["sql", "postgresql", "mysql", "sqlite"],
+  "Docker": ["docker"],
+  "Kubernetes": ["kubernetes", "k8s"],
+  "AWS": ["aws", "amazon web services"],
+  "Git": ["git", "github", "gitlab"],
+  "Agile Methodologies": ["agile", "scrum", "kanban"]
+}

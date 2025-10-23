@@ -1,0 +1,13 @@
+PyMuPDF
+python-multipart
+aiofiles==24.1.0
+annotated-types==0.7.0
+anyio==4.4.0
+fastapi==0.112.0
+google-generativeai==0.7.2
+pydantic==2.9.1
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+typing-extensions==4.12.2
+unstructured[all-docs]==0.15.7
+uvicorn==0.30.3
